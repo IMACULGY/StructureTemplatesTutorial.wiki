@@ -20,7 +20,7 @@ Simply put, a structure template is a structure that you can spawn in your world
 ```
 Though it may look confusing at first, it is actually quite simple to understand. Each line in the body of `"regionsToFill"` represents an area that needs to be filled with a block in order to fully construct the structure. The .prefab file of a structure can be exported for use in other modules like GooeysQuests.
 
-The .prefab file corresponds to a Moai/Easter Island head made out of stone blocks. Here is what it looks like in-game:
+The .prefab file shown above corresponds to a Moai/Easter Island head made out of stone blocks. Here is what it looks like in-game:
 (image)
 With the power of Structure Templates, multiple Moai Heads can be spawned without having to build each one seperately!
 (image)
